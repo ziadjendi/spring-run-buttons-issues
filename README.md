@@ -11,7 +11,8 @@ The source code is not public at the moment.
 
 - **Cursor**: Extensions panel, search for "Spring Run Buttons", or see it on
   [Open VSX](https://open-vsx.org/extension/ziadjendi/spring-run-buttons).
-- **VS Code**: coming soon to the Visual Studio Marketplace.
+- **VS Code**: Extensions panel, search for "Spring Run Buttons", or see it on the
+  [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ziadjendi.spring-run-buttons).
 
 ## Documentation
 
