@@ -1,0 +1,41 @@
+name: Bug report
+description: Something does not work as expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      placeholder: "0.3.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: editor
+    attributes:
+      label: Editor
+      options: [Cursor, VS Code, Other]
+    validations:
+      required: true
+  - type: input
+    id: editor-version
+    attributes:
+      label: Editor version and operating system
+      placeholder: "Cursor 2.3, macOS 15"
+  - type: dropdown
+    id: build
+    attributes:
+      label: Build tool
+      options: [Gradle (Kotlin DSL), Gradle (Groovy), Maven]
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: "Output panel, channel \"Spring Run Buttons\". Remove passwords, tokens and other private values first."
+      render: text
