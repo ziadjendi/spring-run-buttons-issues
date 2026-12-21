@@ -9,8 +9,9 @@ The source code is not public at the moment.
 
 ## Install
 
-- **Cursor**: Extensions panel, search for "Spring Run Buttons" (published on Open VSX).
-- **VS Code**: Extensions panel, search for "Spring Run Buttons" (published on the Visual Studio Marketplace).
+- **Cursor**: Extensions panel, search for "Spring Run Buttons", or see it on
+  [Open VSX](https://open-vsx.org/extension/ziadjendi/spring-run-buttons).
+- **VS Code**: coming soon to the Visual Studio Marketplace.
 
 ## Documentation
 
