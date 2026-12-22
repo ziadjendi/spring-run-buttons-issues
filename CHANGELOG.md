@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.2
+
+- Gradle builds with several modules: Run starts only the app you picked. For the app at the root, `bootRun` also ran in
+  modules that apply the Spring Boot plugin.
+- Library modules that switch `bootJar` off are no longer offered as apps.
+- Settings can now be different for each folder in a window with several folders. The two settings for the
+  status bar still count for the whole window.
+- No more warnings about them in the editor's log.
+
 ## 0.3.1
 
 - Cursor hides extension buttons in the editor title bar by default. The extension now offers once to pin its buttons there (only with your OK, through Cursor's `cursor.general.pinnedTitleActions` setting), and the new command **Spring: Show Buttons in the Editor Title Bar (Cursor)** does the same at any time, and so does a pin button in the Spring panel's title, shown until the buttons are pinned.
